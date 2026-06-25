@@ -22,7 +22,7 @@ function saveTask(){
         contentType: "application/json",
         success: function(created){
             console.log(created);
-            // displayTask(created);
+            displayTask(created);
         },
         error: function(err){console.log(err);}
 
@@ -51,6 +51,7 @@ function updateTask(){
 }
 
 function displayTask(task){
+    console.log("displayTask Called");
     let syntax = `
     <div class="task" id="${task.id}" style="border-color:${task.color}">
         <div class="info">
